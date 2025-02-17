@@ -1,1 +1,1 @@
-* [JavaDoc](https://github.com/szkol3gites/zse-docs-gh.wiki.git) dla języka Java tworzy witrynę dokumentacji
+* [JavaDoc](https://github.com/szkol3gites/zse-docs-gh/wiki/JavaDoc) dla języka Java tworzy witrynę dokumentacji
