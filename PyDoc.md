@@ -1,6 +1,7 @@
 # Narzędzie PyDoc
 
-Link: https://docs.python.org/3/library/pydoc.html
+Link: "https://docs.python.org/3/library/pydoc.html"
+
 ## Instalacja
 
 To narzędzie jest dostępne jako moduł do instalacji z managera pakietów pip przez twórców Python'a
