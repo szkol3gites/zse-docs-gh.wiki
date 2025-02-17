@@ -1,1 +1,2 @@
 * [JavaDoc](https://github.com/szkol3gites/zse-docs-gh/wiki/JavaDoc) dla języka Java tworzy witrynę dokumentacji
+* [PyDoc](https://github.com/szkol3gites/zse-docs-gh/wiki/PyDoc) dla języka Python tworzy dokument HTML lub Python'owski plik pomocy terminalowej
