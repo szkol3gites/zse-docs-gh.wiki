@@ -1,1 +1,1 @@
-Welcome to the zse-docs-gh wiki!
+*  dla języka Java tworzy witrynę dokumentacji
