@@ -1,5 +1,5 @@
 [JavaDoc](https://docs.oracle.com/javase/9/javadoc/javadoc-command.htm)
-   `hr`
+   `<hr/>`
 # Narzędzie JavaDoc
 
 Link: https://docs.oracle.com/javase/9/javadoc/javadoc-command.htm
