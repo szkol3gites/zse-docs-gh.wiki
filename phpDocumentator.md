@@ -12,4 +12,3 @@ Użycie
 ***
 
 `./phpDocumentator -d katalogKlas mojaDokumentacja`
-Wynik
