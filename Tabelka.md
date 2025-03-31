@@ -12,7 +12,7 @@ Akapit informacyjny - Tip | .. tip:: Treść | > **Tip:** Treść
 Fragment kodu - liniowy | `Kod` znak ` na początku i końcu kodu | `Kod` znak ` na początku i końcu kodu
 Fragment kodu - blokowy | .. code-block:: python \n   print("Hello") | ```python \n print("Hello") ```
 Odnośnik wewnętrzny | :ref:`Sekcja | [Sekcja](#sekcja)
-Odnośnik zewnętrzny | "Tekst <https://adres>"_ | "[Tekst] (https://adres)"
+Odnośnik zewnętrzny | "`Tekst <https://adres>`"_ | "[Tekst] (https://adres)"
 Lista numerowana | 1. Element | 1. Element
 Lista wypunktowana | - Element | - Element lub * Element
 Lista definicji | Termin \n   Definicja | **Termin** \n : Definicja
