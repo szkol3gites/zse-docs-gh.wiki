@@ -2,10 +2,10 @@
 
 Polecenie | reStructuredText | Markdown
 -- | -- | --
-Nagłówek poziomu I | ============= (podkreślenie) | # Nagłówek poziomu I
-Nagłówek poziomu II | ------------- (podkreślenie) | ## Nagłówek poziomu II
-Nagłówek poziomu III | Nagłówek poziomu III + ~~~~~~~~~~~~~ | ### Nagłówek poziomu III
-Nagłówek poziomu IV | Nagłówek poziomu IV + ^^^^^^^^^^^^^ | #### Nagłówek poziomu IV
+Nagłówek poziomu I | ============= (podkreślenie) | # tekst
+Nagłówek poziomu II | ------------- (podkreślenie) | ## tekst
+Nagłówek poziomu III | Nagłówek poziomu III + ~~~~~~~~~~~~~ | ### tekst
+Nagłówek poziomu IV | Nagłówek poziomu IV + ^^^^^^^^^^^^^ | #### tekst
 Akapit tekstowy | Tekst rozdzielony pustą linią | Tekst rozdzielony pustą linią
 Akapit informacyjny - Note | .. note:: Treść | > **Note:** Treść
 Akapit informacyjny - Tip | .. tip:: Treść | > **Tip:** Treść
