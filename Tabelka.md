@@ -18,4 +18,4 @@ Lista wypunktowana | - Element | - Element lub * Element
 Lista definicji | Termin \n   Definicja | **Termin** \n : Definicja
 Obraz | .. image:: sciezka.jpg \n   :width: 300px \n   :align: center \n   :alt: Opis \n   :figcaption: Podpis | ![Opis](sciezka.jpg)
 Tabela z danymi | ```+------+-------+ \n | Kol1
-Lista zadań | Brak natywnej składni | - [x] Zadanie wykonane \n - [ ] Zadanie niewykonane
+Lista zadań | Brak | - [x] Zadanie wykonane \n - [ ] Zadanie niewykonane
