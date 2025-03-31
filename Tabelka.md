@@ -9,7 +9,7 @@ Nagłówek poziomu IV | Nagłówek poziomu IV + ^^^^^^^^^^^^^ | #### tekst
 Akapit tekstowy | Tekst rozdzielony pustą linią | Tekst rozdzielony pustą linią
 Akapit informacyjny - Note | .. note:: Treść | > **Note:** Treść
 Akapit informacyjny - Tip | .. tip:: Treść | > **Tip:** Treść
-Fragment kodu - liniowy | `Kod` znak ` | `Kod` znak `
+Fragment kodu - liniowy | `Kod` znak ` na początku i końcu kodu | `Kod` znak ` na początku i końcu kodu
 Fragment kodu - blokowy | .. code-block:: python \n   print("Hello") | ```python \n print("Hello") ```
 Odnośnik wewnętrzny | :ref:`Sekcja | [Sekcja](#sekcja)
 Odnośnik zewnętrzny | `Tekst <https://adres>`_ | [Tekst](https://adres)
